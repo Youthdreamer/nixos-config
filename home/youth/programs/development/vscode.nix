@@ -1,6 +1,6 @@
 {pkgs-unstable, ...}: {
   programs.vscode = {
-    enable = true;
+    enable = false;
     mutableExtensionsDir = true;
     package = pkgs-unstable.vscode;
   };

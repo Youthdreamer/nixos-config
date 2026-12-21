@@ -1,8 +1,6 @@
 {
   description = "Cook configuration";
   nixConfig = {
-    extra-substituters = ["https://noctalia.cachix.org"];
-    extra-trusted-public-keys = ["noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="];
     substituters = [
       "https://cache.nixos.org"
     ];
@@ -11,7 +9,7 @@
     ];
   };
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-26.11";
     nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
     agenix.url = "github:ryantm/agenix";
@@ -27,10 +25,10 @@
     # BiliBili 直播弹幕工具
     bili-danmaku-tui.url = "github:Youthdreamer/bili-danmaku-tui";
 
-    catppuccin.url = "github:catppuccin/nix/release-26.05";
+    catppuccin.url = "github:catppuccin/nix/release-26.11";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
@@ -44,7 +42,6 @@
     bili-danmaku-tui,
     agenix,
     catppuccin,
-    noctalia,
     ...
   } @ inputs: let
     system = "x86_64-linux";
@@ -78,7 +75,6 @@
               imports = [
                 catppuccin.homeModules.catppuccin
                 agenix.homeManagerModules.default
-                noctalia.homeModules.default
                 ./home/youth
               ];
               home.packages = [

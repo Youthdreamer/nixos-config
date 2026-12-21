@@ -63,7 +63,6 @@
   catppuccin.fzf = {
     enable = true;
     flavor = "mocha";
-    accent = "mauve";
   };
 
   # fd查找

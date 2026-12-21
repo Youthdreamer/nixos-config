@@ -125,8 +125,8 @@
     fontconfig = {
       enable = true;
       defaultFonts = {
-        serif = ["Noto Sans" "Noto Sans CJK SC"];
-        sansSerif = ["Noto Serif" "Noto Serif CJK SC"];
+        serif = ["Noto Sans CJK SC" "Noto Sans"];
+        sansSerif = ["Noto Sans CJK SC" "Noto Serif"];
         monospace = ["Fira Code"];
       };
     };
@@ -146,6 +146,7 @@
   services.gnome.gnome-keyring.enable = true;
   services.xserver.enable = true;
   security.pam.services.gdm.enableGnomeKeyring = true;
+  programs.noctalia.enable = true;
 
   # Enable sound.
   services.pulseaudio.enable = false;
